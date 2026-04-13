@@ -1,9 +1,9 @@
 const express = require('express'); 
 const app = express(); 
-const userRoutes = require('./routes/userRoutes');  
+const userRoutes = require('./src/routes/clientesRoutes');  
  
 // Middleware para servir os arquivos estáticos do front-end 
-app.use(express.static('public')); 
+app.use(express.static('src/public')); 
  
 // Middleware para interpretar JSON no corpo das requisições 
 app.use(express.json()); 
